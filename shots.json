@@ -1,0 +1,6 @@
+[
+  { "file": "1-list.png", "path": "#/", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-filtered.png", "path": "#/ (Audio filter)", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "3-deal.png", "path": "#/deal/shark-navigator-rv2401", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "4-phone.png", "path": "#/", "viewport": { "width": 390, "height": 844 } }
+]
